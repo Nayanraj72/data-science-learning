@@ -1,0 +1,9 @@
+# Ignore CSV files inside Pandas folder
+Pandas/*.csv
+
+# Ignore JSON files inside Pandas folder
+Pandas/*.json
+
+# Ignore Excel files inside Pandas folder
+Pandas/*.xlsx
+Pandas/*.xls
